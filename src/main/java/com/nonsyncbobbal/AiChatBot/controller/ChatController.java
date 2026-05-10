@@ -26,9 +26,7 @@ public class ChatController {
                 .prompt()
                 .user(userMessage)
                 .options(OpenAiChatOptions.builder()
-                        .maxTokens(150)
-                        .temperature(0.7)
-                        .build())
+                        .maxCompletionTokens(150))
                 .call()
                 .content();
     }
